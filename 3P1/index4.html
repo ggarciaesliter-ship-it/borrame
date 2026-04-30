@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Promedio</title>
+</head>
+<body>
+    <h2>Calcula el promedio</h2>
+    <p>Ingresa numeros separados por coma:</p>
+    <input type="text" id="numeros">
+    <button onclick="calcularPromedio()">Promedio</button>
+<script>
+    function calcularPromedio(){
+let entrada= document.getElementById("numeros").value;
+let arreglo=entrada.split(",");
+let suma=0;
+for (let i = 0; i <arreglo.length; i++){
+let numero = parseFloat(arreglo[i]);
+if(isNaN(numero)){
+alert("Error: Ingresa solo numeros separados");
+return;
+
+}
+suma+= numero;
+}
+let promedio= suma/ arreglo.length;
+alert("El promedio es:"+ promedio);
+
+
+    }
+    </script>        
+</body>
+
